@@ -1,0 +1,6 @@
+{
+  "name": "City Tycoon",
+  "description": "Permainan papan pastel multiplayer dengan 44 petak (32 kota dunia), ilustrasi landmark otomatis, 2 dadu, sertifikat properti, tukar aset, rumah & hotel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
